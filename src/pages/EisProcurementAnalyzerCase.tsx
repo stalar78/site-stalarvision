@@ -71,7 +71,7 @@ export default function EisProcurementAnalyzerCase() {
       <main>
         <section className="relative overflow-hidden pb-18 pt-32 sm:pb-24 sm:pt-36">
           <div aria-hidden="true" className="absolute left-1/2 top-0 h-[38rem] w-[38rem] -translate-x-1/2 rounded-full bg-indigo-600/15 blur-[130px]" />
-          <div aria-hidden="true" className="absolute right-[-10rem] top-40 h-80 w-80 rounded-full bg-cyan-500/10 blur-[100px]" />
+          <div aria-hidden="true" className="absolute right-[-10rem] top-40 h-80 w-80 rounded-full bg-indigo-500/10 blur-[100px]" />
 
           <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8">
             <div>
@@ -264,7 +264,7 @@ export default function EisProcurementAnalyzerCase() {
                     index === 0
                       ? 'border-emerald-400/25 bg-emerald-500/8'
                       : index === 1
-                        ? 'border-cyan-400/25 bg-cyan-500/8'
+                        ? 'border-indigo-400/25 bg-indigo-500/8'
                         : 'border-indigo-400/25 bg-indigo-500/8'
                   }`}
                 >
@@ -280,7 +280,7 @@ export default function EisProcurementAnalyzerCase() {
         </section>
 
         <section id={eisProcurementAnalyzerCase.outputs.id} className="relative overflow-hidden bg-slate-950 py-16 sm:py-20">
-          <div aria-hidden="true" className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-blue-500/10 blur-[120px]" />
+          <div aria-hidden="true" className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-indigo-500/10 blur-[120px]" />
           <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-9 max-w-3xl sm:mb-12">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
@@ -460,10 +460,10 @@ export default function EisProcurementAnalyzerCase() {
         </section>
 
         <section id={eisProcurementAnalyzerCase.developmentPerspective.id} className="relative overflow-hidden bg-slate-950 py-16 sm:py-20">
-          <div aria-hidden="true" className="absolute left-[-8rem] top-16 h-80 w-80 rounded-full bg-cyan-500/10 blur-[110px]" />
+          <div aria-hidden="true" className="absolute left-[-8rem] top-16 h-80 w-80 rounded-full bg-indigo-500/10 blur-[110px]" />
           <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-9 max-w-4xl sm:mb-12">
-              <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-cyan-200">
+              <div className="inline-flex items-center gap-2 rounded-full border border-indigo-300/25 bg-indigo-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-indigo-200">
                 <FolderKanban size={14} />
                 {eisProcurementAnalyzerCase.developmentPerspective.eyebrow}
               </div>
@@ -481,14 +481,14 @@ export default function EisProcurementAnalyzerCase() {
             <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
               {eisProcurementAnalyzerCase.developmentPerspective.groups.map((group) => (
                 <article key={group.title} className="rounded-[2rem] border border-slate-800 bg-slate-900/45 p-5 sm:p-6">
-                  <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-500/10 text-cyan-200">
+                  <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-500/10 text-indigo-200">
                     <FileSearch size={22} />
                   </div>
                   <h3 className="text-lg font-bold text-white">{group.title}</h3>
                   <div className="mt-4 space-y-2.5">
                     {group.items.map((item) => (
                       <div key={item} className="flex items-start gap-3 text-sm leading-relaxed text-slate-300">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-300" />
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-300" />
                         <span>{item}</span>
                       </div>
                     ))}

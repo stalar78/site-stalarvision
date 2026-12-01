@@ -45,7 +45,7 @@ export default function Articles() {
       <main>
         <section className="relative overflow-hidden pb-14 pt-32 sm:pb-18 sm:pt-36">
           <div aria-hidden="true" className="absolute left-1/2 top-0 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-indigo-600/15 blur-[130px]" />
-          <div aria-hidden="true" className="absolute right-[-8rem] top-36 h-80 w-80 rounded-full bg-cyan-500/10 blur-[100px]" />
+          <div aria-hidden="true" className="absolute right-[-8rem] top-36 h-80 w-80 rounded-full bg-indigo-500/10 blur-[100px]" />
 
           <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="max-w-4xl">
@@ -70,13 +70,13 @@ export default function Articles() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-7 flex items-end justify-between gap-5">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-cyan-300">Новый материал</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-indigo-300">Новый материал</p>
                 <h2 className="mt-3 text-2xl font-bold text-white sm:text-3xl">Редакционный разбор</h2>
               </div>
             </div>
 
             <div className="grid gap-6 2xl:grid-cols-[minmax(0,1fr)_18rem] 2xl:items-start">
-              <article className="min-w-0 overflow-hidden rounded-[2.25rem] border border-white/10 bg-[radial-gradient(circle_at_18%_12%,rgba(34,211,238,0.14),transparent_32%),linear-gradient(135deg,rgba(15,23,42,0.96),rgba(2,6,23,0.98))] shadow-2xl shadow-slate-950/35">
+              <article className="min-w-0 overflow-hidden rounded-[2.25rem] border border-white/10 bg-[radial-gradient(circle_at_18%_12%,rgba(99,102,241,0.091),transparent_32%),linear-gradient(135deg,rgba(15,23,42,0.96),rgba(2,6,23,0.98))] shadow-2xl shadow-slate-950/35">
                 <div className="grid min-w-0 lg:grid-cols-[minmax(0,3fr)_minmax(320px,2fr)]">
                   <a
                     href={featuredArticle.path}
@@ -94,7 +94,7 @@ export default function Articles() {
                   </a>
                   <div className="min-w-0 flex flex-col justify-center p-6 sm:p-8 lg:order-1 2xl:p-10">
                     <div className="mb-5 flex flex-wrap items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
-                      <span className="rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-1 text-cyan-200">
+                      <span className="rounded-full border border-indigo-300/25 bg-indigo-300/10 px-3 py-1 text-indigo-200">
                         {featuredArticle.category}
                       </span>
                       <time dateTime={featuredArticle.publishedAt}>
@@ -145,7 +145,7 @@ export default function Articles() {
           <section className="bg-slate-950 pb-16 sm:pb-20">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <div className="mb-7">
-                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-cyan-300">Ещё материалы</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-indigo-300">Ещё материалы</p>
                 <h2 className="mt-3 text-2xl font-bold text-white sm:text-3xl">Редакционные публикации</h2>
               </div>
               <div className="grid gap-6">
@@ -159,7 +159,7 @@ export default function Articles() {
                     >
                       <div className="min-w-0 p-6 sm:p-8 lg:p-9">
                         <div className="mb-5 flex flex-wrap items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
-                          <span className="rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-1 text-cyan-200">
+                          <span className="rounded-full border border-indigo-300/25 bg-indigo-300/10 px-3 py-1 text-indigo-200">
                             {article.category}
                           </span>
                           <time dateTime={article.publishedAt}>

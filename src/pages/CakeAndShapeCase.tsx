@@ -60,21 +60,21 @@ export default function CakeAndShapeCase() {
   }, []);
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-slate-950 text-white selection:bg-emerald-500/30 selection:text-emerald-100">
+    <div className="min-h-screen overflow-x-hidden bg-slate-950 text-white selection:bg-indigo-500/30 selection:text-indigo-100">
       <Navbar />
       <main>
         <section className="relative overflow-hidden pb-16 pt-32 sm:pb-24 sm:pt-36">
-          <div aria-hidden="true" className="absolute left-[-12rem] top-24 h-96 w-96 rounded-full bg-emerald-500/15 blur-[120px]" />
+          <div aria-hidden="true" className="absolute left-[-12rem] top-24 h-96 w-96 rounded-full bg-indigo-500/15 blur-[120px]" />
           <div aria-hidden="true" className="absolute right-[-10rem] top-0 h-[30rem] w-[30rem] rounded-full bg-indigo-500/15 blur-[130px]" />
           <div className="relative z-10 mx-auto grid max-w-7xl gap-9 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:px-8">
             <div>
-              <div className="mb-5 inline-flex rounded-full border border-emerald-300/25 bg-emerald-500/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.22em] text-emerald-200">
+              <div className="mb-5 inline-flex rounded-full border border-indigo-300/25 bg-indigo-500/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.22em] text-indigo-200">
                 {cakeAndShapeCase.hero.eyebrow}
               </div>
               <h1 className="max-w-4xl text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-5xl lg:text-6xl">
                 {cakeAndShapeCase.hero.title}
               </h1>
-              <p className="mt-6 text-lg font-semibold leading-relaxed text-emerald-100 sm:text-2xl">
+              <p className="mt-6 text-lg font-semibold leading-relaxed text-indigo-100 sm:text-2xl">
                 {cakeAndShapeCase.hero.lead}
               </p>
               <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
@@ -84,11 +84,11 @@ export default function CakeAndShapeCase() {
                 {cakeAndShapeCase.hero.techLine}
               </div>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                <a href={cakeAndShapeCase.hero.primaryCta.href} {...externalLinkProps} className="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500 px-6 py-3.5 font-bold text-slate-950 transition hover:bg-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-200">
+                <a href={cakeAndShapeCase.hero.primaryCta.href} {...externalLinkProps} className="inline-flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-3.5 font-bold text-white transition hover:bg-indigo-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-200">
                   {cakeAndShapeCase.hero.primaryCta.label}
                   <ExternalLink size={18} />
                 </a>
-                <a href={cakeAndShapeCase.hero.secondaryCta.href} {...externalLinkProps} className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-700 bg-slate-900/80 px-6 py-3.5 font-semibold text-slate-100 transition hover:border-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-200">
+                <a href={cakeAndShapeCase.hero.secondaryCta.href} {...externalLinkProps} className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-700 bg-slate-900/80 px-6 py-3.5 font-semibold text-slate-100 transition hover:border-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-200">
                   {cakeAndShapeCase.hero.secondaryCta.label}
                   <Github size={18} />
                 </a>
@@ -104,13 +104,13 @@ export default function CakeAndShapeCase() {
               <div>
                 <h2 className="text-3xl font-bold sm:text-4xl">{cakeAndShapeCase.overview.title}</h2>
                 <p className="mt-4 text-base leading-relaxed text-slate-400 sm:text-lg">{cakeAndShapeCase.overview.description}</p>
-                <p className="mt-5 rounded-2xl border border-cyan-300/20 bg-cyan-500/10 p-4 text-sm leading-relaxed text-cyan-100">{cakeAndShapeCase.overview.note}</p>
+                <p className="mt-5 rounded-2xl border border-indigo-300/20 bg-indigo-500/10 p-4 text-sm leading-relaxed text-indigo-100">{cakeAndShapeCase.overview.note}</p>
               </div>
               <div className="rounded-[2rem] border border-slate-800 bg-slate-900/45 p-5 sm:p-6">
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {cakeAndShapeCase.overview.flow.map((item, index) => (
                     <div key={item} className="rounded-2xl border border-white/8 bg-slate-950/55 p-4">
-                      <div className="mb-3 text-xs font-bold text-emerald-300">{String(index + 1).padStart(2, '0')}</div>
+                      <div className="mb-3 text-xs font-bold text-indigo-300">{String(index + 1).padStart(2, '0')}</div>
                       <div className="font-semibold text-white">{item}</div>
                     </div>
                   ))}
@@ -129,7 +129,7 @@ export default function CakeAndShapeCase() {
                 <div className="mt-6 grid gap-3 sm:grid-cols-2">
                   {section.items.map((item) => (
                     <div key={item} className="rounded-2xl border border-slate-800 bg-slate-900/45 p-4 text-sm font-medium text-slate-200">
-                      <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-emerald-300 align-middle" />
+                      <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-indigo-300 align-middle" />
                       {item}
                     </div>
                   ))}
@@ -146,7 +146,7 @@ export default function CakeAndShapeCase() {
             <div>
               <h2 className="text-3xl font-bold sm:text-4xl">{cakeAndShapeCase.siteSettings.title}</h2>
               <p className="mt-4 text-base leading-relaxed text-slate-400 sm:text-lg">{cakeAndShapeCase.siteSettings.description}</p>
-              <p className="mt-5 rounded-2xl border border-amber-300/20 bg-amber-500/10 p-4 text-sm leading-relaxed text-amber-50/90">{cakeAndShapeCase.siteSettings.note}</p>
+              <p className="mt-5 rounded-2xl border border-slate-300/20 bg-slate-500/10 p-4 text-sm leading-relaxed text-slate-200/90">{cakeAndShapeCase.siteSettings.note}</p>
             </div>
           </div>
         </section>
@@ -157,24 +157,24 @@ export default function CakeAndShapeCase() {
             <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
               {cakeAndShapeCase.architecture.items.map((item) => (
                 <article key={item.title} className="rounded-[2rem] border border-slate-800 bg-slate-900/45 p-6">
-                  <Layers3 className="mb-5 text-cyan-200" size={24} />
+                  <Layers3 className="mb-5 text-indigo-200" size={24} />
                   <h3 className="text-xl font-bold">{item.title}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-slate-400">{item.description}</p>
                 </article>
               ))}
             </div>
-            <p className="mt-5 rounded-2xl border border-cyan-300/20 bg-cyan-500/10 p-4 text-sm text-cyan-100">{cakeAndShapeCase.architecture.sharedClient}</p>
+            <p className="mt-5 rounded-2xl border border-indigo-300/20 bg-indigo-500/10 p-4 text-sm text-indigo-100">{cakeAndShapeCase.architecture.sharedClient}</p>
           </div>
         </section>
 
         <section className="bg-slate-950 py-16 sm:py-20">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid gap-5 lg:grid-cols-3">
-              <article className="rounded-[2rem] border border-emerald-400/20 bg-emerald-500/8 p-6 sm:p-8">
-                <ShieldCheck className="mb-5 text-emerald-200" size={26} />
+              <article className="rounded-[2rem] border border-indigo-400/20 bg-indigo-500/8 p-6 sm:p-8">
+                <ShieldCheck className="mb-5 text-indigo-200" size={26} />
                 <h2 className="text-2xl font-bold">{cakeAndShapeCase.engineering.title}</h2>
                 <div className="mt-5 space-y-3">
-                  {cakeAndShapeCase.engineering.items.map((item) => <p key={item} className="text-sm leading-relaxed text-emerald-50/90">{item}</p>)}
+                  {cakeAndShapeCase.engineering.items.map((item) => <p key={item} className="text-sm leading-relaxed text-indigo-50/90">{item}</p>)}
                 </div>
               </article>
               <article className="rounded-[2rem] border border-indigo-400/20 bg-indigo-500/8 p-6 sm:p-8">
@@ -183,10 +183,10 @@ export default function CakeAndShapeCase() {
                 <p className="mt-4 text-sm leading-relaxed text-indigo-50/90">{cakeAndShapeCase.production.description}</p>
                 <div className="mt-5 flex flex-wrap gap-2">{cakeAndShapeCase.production.flow.map((item) => <span key={item} className="rounded-full bg-slate-950/45 px-3 py-1 text-xs font-bold text-indigo-100">{item}</span>)}</div>
               </article>
-              <article className="rounded-[2rem] border border-amber-400/20 bg-amber-500/8 p-6 sm:p-8">
-                <LockKeyhole className="mb-5 text-amber-200" size={26} />
+              <article className="rounded-[2rem] border border-slate-400/20 bg-slate-500/8 p-6 sm:p-8">
+                <LockKeyhole className="mb-5 text-slate-200" size={26} />
                 <h2 className="text-2xl font-bold">{cakeAndShapeCase.evolution.title}</h2>
-                <p className="mt-4 text-sm leading-relaxed text-amber-50/90">{cakeAndShapeCase.evolution.description}</p>
+                <p className="mt-4 text-sm leading-relaxed text-slate-50/90">{cakeAndShapeCase.evolution.description}</p>
               </article>
             </div>
           </div>
@@ -205,9 +205,9 @@ export default function CakeAndShapeCase() {
         </section>
 
         <section className="bg-slate-950 px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-          <div className="mx-auto max-w-5xl rounded-[2rem] border border-emerald-500/25 bg-gradient-to-br from-emerald-600/18 to-slate-900 p-6 shadow-2xl shadow-emerald-950/20 sm:p-8 lg:p-10">
+          <div className="mx-auto max-w-5xl rounded-[2rem] border border-indigo-500/25 bg-gradient-to-br from-indigo-600/18 to-slate-900 p-6 shadow-2xl shadow-indigo-950/20 sm:p-8 lg:p-10">
             <h2 className="max-w-3xl text-3xl font-bold sm:text-4xl">{cakeAndShapeCase.finalCta.title}</h2>
-            <p className="mt-4 max-w-3xl text-base leading-relaxed text-emerald-50/85 sm:text-lg">{cakeAndShapeCase.finalCta.description}</p>
+            <p className="mt-4 max-w-3xl text-base leading-relaxed text-indigo-50/85 sm:text-lg">{cakeAndShapeCase.finalCta.description}</p>
             <a href={cakeAndShapeCase.finalCta.buttonHref} className="mt-7 inline-flex items-center justify-center rounded-2xl bg-white px-6 py-3.5 font-bold text-slate-950 transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80">
               {cakeAndShapeCase.finalCta.buttonLabel}
               <ArrowDown size={18} className="ml-2" />

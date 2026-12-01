@@ -61,7 +61,7 @@ export default function WebApplicationDevelopment() {
       <main>
         <section className="relative overflow-hidden pt-32 pb-18 sm:pt-36 sm:pb-24">
           <div className="absolute left-1/2 top-0 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-indigo-600/15 blur-[130px]" />
-          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-violet-500/10 blur-[100px]" />
+          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-indigo-500/10 blur-[100px]" />
 
           <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8">
             <div aria-labelledby="web-application-development-title">
@@ -309,7 +309,7 @@ export default function WebApplicationDevelopment() {
         </section>
 
         <section id={webApplicationDevelopmentPage.technologies.id} className="relative overflow-hidden bg-slate-950 py-16 sm:py-20">
-          <div className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-blue-500/10 blur-[120px]" />
+          <div className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-indigo-500/10 blur-[120px]" />
           <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-9 max-w-3xl sm:mb-12">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">

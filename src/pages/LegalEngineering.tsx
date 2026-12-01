@@ -97,11 +97,11 @@ export default function LegalEngineering() {
       <main>
         <section className="relative overflow-hidden pt-32 pb-18 sm:pt-36 sm:pb-24">
           <div className="absolute left-1/2 top-0 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-indigo-600/15 blur-[130px]" />
-          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-cyan-500/10 blur-[100px]" />
+          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-indigo-500/10 blur-[100px]" />
 
           <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8">
             <section aria-labelledby="legal-engineering-title">
-              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-cyan-200 sm:mb-6">
+              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-indigo-300/25 bg-indigo-300/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-indigo-200 sm:mb-6">
                 <Workflow size={14} />
                 <span>{legalEngineeringPage.hero.eyebrow}</span>
               </div>
@@ -137,7 +137,7 @@ export default function LegalEngineering() {
 
             <aside className="rounded-[2rem] border border-slate-800 bg-slate-900/55 p-5 shadow-2xl shadow-slate-950/40 backdrop-blur-xl sm:p-7 lg:rounded-[2.5rem]">
               <div className="mb-6 flex items-center gap-3">
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-cyan-300/10 text-cyan-200">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-300/10 text-indigo-200">
                   <Compass size={24} />
                 </div>
                 <div>
@@ -150,7 +150,7 @@ export default function LegalEngineering() {
               <ul className="space-y-3">
                 {legalEngineeringPage.process.items.slice(0, 4).map((item, index) => (
                   <li key={item.title} className="rounded-2xl border border-white/6 bg-slate-950/55 p-4">
-                    <div className="mb-2 text-xs font-bold text-cyan-200">{numbered(index)}</div>
+                    <div className="mb-2 text-xs font-bold text-indigo-200">{numbered(index)}</div>
                     <h3 className="text-sm font-semibold text-white">{item.title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-slate-400">{item.description}</p>
                   </li>
@@ -164,7 +164,7 @@ export default function LegalEngineering() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
               <div>
-                <div className="mb-4 text-xs font-bold uppercase tracking-[0.24em] text-cyan-200">Профессиональная основа</div>
+                <div className="mb-4 text-xs font-bold uppercase tracking-[0.24em] text-indigo-200">Профессиональная основа</div>
                 <h2 className="text-3xl font-bold text-white sm:text-4xl">{legalEngineeringPage.professionalBasis.title}</h2>
               </div>
               <div className="rounded-3xl border border-slate-800 bg-slate-900/45 p-5 sm:p-7">
@@ -184,7 +184,7 @@ export default function LegalEngineering() {
         </section>
 
         <section id={legalEngineeringPage.contours.id} className="relative overflow-hidden bg-slate-950 py-16 sm:py-20">
-          <div className="absolute right-[-10rem] top-12 h-96 w-96 rounded-full bg-cyan-500/8 blur-[120px]" />
+          <div className="absolute right-[-10rem] top-12 h-96 w-96 rounded-full bg-indigo-500/8 blur-[120px]" />
           <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-9 max-w-3xl sm:mb-12">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">{legalEngineeringPage.contours.title}</h2>
@@ -192,19 +192,19 @@ export default function LegalEngineering() {
             </div>
             <div className="grid gap-5 lg:grid-cols-2">
               {legalEngineeringPage.contours.items.map((contour, index) => (
-                <article key={contour.title} className={`flex flex-col rounded-[2rem] border p-6 sm:p-8 ${index === 0 ? 'border-cyan-300/25 bg-cyan-300/8' : 'border-indigo-300/20 bg-indigo-500/8'}`}>
-                  <div className="mb-4 text-xs font-bold uppercase tracking-[0.24em] text-cyan-200">{contour.eyebrow}</div>
+                <article key={contour.title} className={`flex flex-col rounded-[2rem] border p-6 sm:p-8 ${index === 0 ? 'border-indigo-300/25 bg-indigo-300/8' : 'border-indigo-300/20 bg-indigo-500/8'}`}>
+                  <div className="mb-4 text-xs font-bold uppercase tracking-[0.24em] text-indigo-200">{contour.eyebrow}</div>
                   <h3 className="text-2xl font-bold text-white sm:text-3xl">{contour.title}</h3>
                   <p className="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">{contour.description}</p>
                   <ul className="mt-6 grow space-y-3">
                     {contour.items.map((item) => (
                       <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-slate-200">
-                        <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-cyan-300" />
+                        <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-indigo-300" />
                         <span>{item}</span>
                       </li>
                     ))}
                   </ul>
-                  <a href={contour.href} className="mt-7 inline-flex w-fit items-center gap-2 rounded-2xl border border-white/15 bg-slate-950/45 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-cyan-200/45 hover:text-cyan-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70">
+                  <a href={contour.href} className="mt-7 inline-flex w-fit items-center gap-2 rounded-2xl border border-white/15 bg-slate-950/45 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-indigo-200/45 hover:text-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70">
                     {contour.cta}
                     <ArrowRight size={18} />
                   </a>
@@ -237,10 +237,10 @@ export default function LegalEngineering() {
 
         <section id={legalEngineeringPage.linkage.id} className="bg-slate-950 py-8 sm:py-12">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-            <div className="rounded-3xl border border-cyan-300/20 bg-cyan-300/8 p-6 sm:p-8">
-              <div className="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-cyan-200">Связь права и реализации</div>
+            <div className="rounded-3xl border border-indigo-300/20 bg-indigo-300/8 p-6 sm:p-8">
+              <div className="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-indigo-200">Связь права и реализации</div>
               <h2 className="text-2xl font-bold text-white sm:text-3xl">{legalEngineeringPage.linkage.title}</h2>
-              <p className="mt-4 text-sm leading-relaxed text-cyan-50/80 sm:text-base">{legalEngineeringPage.linkage.description}</p>
+              <p className="mt-4 text-sm leading-relaxed text-indigo-50/80 sm:text-base">{legalEngineeringPage.linkage.description}</p>
             </div>
           </div>
         </section>
@@ -275,7 +275,7 @@ export default function LegalEngineering() {
                 </article>
               ))}
             </div>
-            <p className="mt-6 rounded-3xl border border-cyan-300/20 bg-cyan-300/8 p-5 text-base font-semibold leading-relaxed text-cyan-100 sm:p-6">
+            <p className="mt-6 rounded-3xl border border-indigo-300/20 bg-indigo-300/8 p-5 text-base font-semibold leading-relaxed text-indigo-100 sm:p-6">
               {legalEngineeringPage.architectures.summary}
             </p>
           </div>
@@ -291,16 +291,16 @@ export default function LegalEngineering() {
                 {legalEngineeringPage.dataFlow.description}
               </p>
             </div>
-            <div className="overflow-hidden rounded-[2rem] border border-slate-800 bg-[radial-gradient(circle_at_20%_0%,rgba(34,211,238,0.09),transparent_34%),linear-gradient(135deg,rgba(15,23,42,0.86),rgba(2,6,23,0.96))] p-5 sm:p-8">
+            <div className="overflow-hidden rounded-[2rem] border border-slate-800 bg-[radial-gradient(circle_at_20%_0%,rgba(99,102,241,0.058),transparent_34%),linear-gradient(135deg,rgba(15,23,42,0.86),rgba(2,6,23,0.96))] p-5 sm:p-8">
               <div className="grid gap-3 lg:grid-cols-6 lg:items-center">
                 {legalEngineeringPage.dataFlow.steps.map((step, index) => (
                   <div key={step} className="min-w-0">
-                    <div className="rounded-2xl border border-cyan-300/18 bg-slate-950/65 p-4 text-center">
-                      <div className="mb-2 text-xs font-bold text-cyan-200">{numbered(index)}</div>
+                    <div className="rounded-2xl border border-indigo-300/18 bg-slate-950/65 p-4 text-center">
+                      <div className="mb-2 text-xs font-bold text-indigo-200">{numbered(index)}</div>
                       <div className="break-words text-sm font-semibold text-white">{step}</div>
                     </div>
                     {index < legalEngineeringPage.dataFlow.steps.length - 1 ? (
-                      <div className="mx-auto h-5 w-px bg-cyan-300/35 lg:hidden" />
+                      <div className="mx-auto h-5 w-px bg-indigo-300/35 lg:hidden" />
                     ) : null}
                   </div>
                 ))}
@@ -317,7 +317,7 @@ export default function LegalEngineering() {
         </section>
 
         <section id={legalEngineeringPage.formats.id} className="relative overflow-hidden bg-slate-950 py-16 sm:py-20">
-          <div className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-violet-500/10 blur-[120px]" />
+          <div className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-indigo-500/10 blur-[120px]" />
           <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-9 max-w-3xl sm:mb-12">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
@@ -333,18 +333,18 @@ export default function LegalEngineering() {
                   key={item.title}
                   className={`flex flex-col rounded-3xl border p-5 transition-colors sm:p-6 ${
                     index === 1
-                      ? 'border-cyan-300/30 bg-[radial-gradient(circle_at_50%_0%,rgba(34,211,238,0.14),transparent_36%),rgba(15,23,42,0.62)] shadow-2xl shadow-cyan-950/20'
+                      ? 'border-indigo-300/30 bg-[radial-gradient(circle_at_50%_0%,rgba(99,102,241,0.091),transparent_36%),rgba(15,23,42,0.62)] shadow-2xl shadow-indigo-950/20'
                       : 'border-slate-800 bg-slate-900/45'
                   }`}
                 >
                   <div
                     className={`mb-5 flex h-11 w-11 items-center justify-center rounded-2xl ${
-                      index === 1 ? 'bg-cyan-300/12 text-cyan-200' : 'bg-indigo-500/10 text-indigo-300'
+                      index === 1 ? 'bg-indigo-300/12 text-indigo-200' : 'bg-indigo-500/10 text-indigo-300'
                     }`}
                   >
                     <ClipboardCheck size={22} />
                   </div>
-                  <div className={`mb-3 text-xs font-bold uppercase tracking-[0.22em] ${index === 1 ? 'text-cyan-200/70' : 'text-slate-500'}`}>
+                  <div className={`mb-3 text-xs font-bold uppercase tracking-[0.22em] ${index === 1 ? 'text-indigo-200/70' : 'text-slate-500'}`}>
                     Формат {numbered(index)}
                   </div>
                   <h3 className="text-xl font-bold text-white">{item.title}</h3>
@@ -378,7 +378,7 @@ export default function LegalEngineering() {
             <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {legalEngineeringPage.auditScope.items.map((item) => (
                 <article key={item.title} className="rounded-3xl border border-white/6 bg-gradient-to-br from-slate-900/80 to-slate-950 p-6 sm:p-7">
-                  <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-300/10 text-cyan-200">
+                  <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-300/10 text-indigo-200">
                     <CheckCircle2 size={22} />
                   </div>
                   <h3 className="text-xl font-bold text-white">{item.title}</h3>
@@ -400,7 +400,7 @@ export default function LegalEngineering() {
             <ol className="mt-10 space-y-4">
               {legalEngineeringPage.process.items.map((item, index) => (
                 <li key={item.title} className="grid gap-4 rounded-3xl border border-slate-800 bg-slate-900/45 p-5 sm:grid-cols-[5rem_1fr] sm:p-6">
-                  <div className="text-3xl font-extrabold tracking-tight text-cyan-300">{numbered(index)}</div>
+                  <div className="text-3xl font-extrabold tracking-tight text-indigo-300">{numbered(index)}</div>
                   <div>
                     <h3 className="text-xl font-bold text-white">{item.title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-slate-400 sm:text-base">{item.description}</p>
@@ -413,19 +413,19 @@ export default function LegalEngineering() {
 
         <section id={legalEngineeringPage.caseStudy.id} className="bg-slate-950 py-16 sm:py-20">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="rounded-[2rem] border border-cyan-300/20 bg-cyan-300/8 p-6 sm:p-8 lg:p-10">
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-950/55 text-cyan-200">
+            <div className="rounded-[2rem] border border-indigo-300/20 bg-indigo-300/8 p-6 sm:p-8 lg:p-10">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-950/55 text-indigo-200">
                 <GitBranch size={24} />
               </div>
               <h2 className="max-w-3xl text-3xl font-bold text-white sm:text-4xl">
                 {legalEngineeringPage.caseStudy.title}
               </h2>
-              <p className="mt-4 max-w-3xl text-base leading-relaxed text-cyan-100/85 sm:text-lg">
+              <p className="mt-4 max-w-3xl text-base leading-relaxed text-indigo-100/85 sm:text-lg">
                 {legalEngineeringPage.caseStudy.description}
               </p>
               <a
                 href={legalEngineeringPage.caseStudy.href}
-                className="mt-7 inline-flex items-center gap-2 rounded-2xl border border-cyan-200/25 bg-slate-950/55 px-5 py-3 text-sm font-semibold text-cyan-100 transition-colors hover:border-cyan-100/45 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200/70 sm:text-base"
+                className="mt-7 inline-flex items-center gap-2 rounded-2xl border border-indigo-200/25 bg-slate-950/55 px-5 py-3 text-sm font-semibold text-indigo-100 transition-colors hover:border-indigo-100/45 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-200/70 sm:text-base"
               >
                 {legalEngineeringPage.caseStudy.linkLabel}
                 <ArrowRight size={18} />
@@ -437,7 +437,7 @@ export default function LegalEngineering() {
         <section id={legalEngineeringPage.clientProofSection.id} className="bg-slate-950 py-16 sm:py-20">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-9 max-w-3xl sm:mb-12">
-              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.22em] text-cyan-200">
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-indigo-300/20 bg-indigo-300/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.22em] text-indigo-200">
                 {legalEngineeringPage.clientProofSection.eyebrow}
               </div>
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
@@ -452,10 +452,10 @@ export default function LegalEngineering() {
                   className="grid gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(18rem,0.9fr)] lg:items-start"
                 >
                   <div className="rounded-[2rem] border border-white/8 bg-slate-900/45 p-6 sm:p-8 lg:p-10">
-                    <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.22em] text-cyan-200">
+                    <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-indigo-300/20 bg-indigo-300/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.22em] text-indigo-200">
                       {proof.eyebrow}
                     </div>
-                    <div className="mb-4 text-sm font-semibold text-cyan-200">{proof.company}</div>
+                    <div className="mb-4 text-sm font-semibold text-indigo-200">{proof.company}</div>
                     <blockquote className="max-w-3xl text-lg leading-relaxed text-white sm:text-xl">
                       {proof.quote}
                     </blockquote>
@@ -479,7 +479,7 @@ export default function LegalEngineering() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={proof.openAriaLabel}
-                      className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70"
+                      className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70"
                     >
                       <img
                         src={proof.image}
