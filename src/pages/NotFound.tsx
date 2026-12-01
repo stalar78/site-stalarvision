@@ -3,27 +3,30 @@ import { ArrowLeft, Compass } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { applyDocumentMeta } from '@/lib/meta';
 import { profile } from '@/data/profile';
+import legalPageSeo from '@/data/legalPageSeo.json';
+
+const notFoundSeo = legalPageSeo.notFound;
 
 export default function NotFound() {
   useEffect(() => {
     applyDocumentMeta({
       lang: profile.seo.htmlLang,
-      title: `Страница не найдена | ${profile.brand.fullName}`,
+      title: notFoundSeo.title,
       description:
-        `Запрошенная страница не найдена. Вернитесь на главную ${profile.brand.fullName} или используйте основные разделы сайта.`,
-      ogTitle: `Страница не найдена | ${profile.brand.fullName}`,
+        notFoundSeo.description,
+      ogTitle: notFoundSeo.title,
       ogDescription:
-        `Запрошенная страница не найдена. Вернитесь на главную ${profile.brand.fullName}.`,
+        notFoundSeo.ogDescription,
       ogType: profile.seo.ogType,
       ogLocale: profile.seo.ogLocale,
       ogSiteName: profile.brand.fullName,
-      ogUrl: new URL(window.location.pathname || '/', profile.seo.siteUrl).toString(),
+      ogUrl: null,
       ogImage: profile.seo.ogImageUrl,
-      canonical: new URL(window.location.pathname || '/', profile.seo.siteUrl).toString(),
+      canonical: null,
       twitterCard: profile.seo.twitterCard,
-      twitterTitle: `Страница не найдена | ${profile.brand.fullName}`,
+      twitterTitle: notFoundSeo.title,
       twitterDescription:
-        `Запрошенная страница не найдена. Вернитесь на главную ${profile.brand.fullName}.`,
+        notFoundSeo.ogDescription,
       twitterImage: profile.seo.ogImageUrl,
       themeColor: profile.seo.themeColor,
       robots: 'noindex,nofollow',

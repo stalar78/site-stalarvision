@@ -63,7 +63,7 @@ export const servicesSection = {
         'Сверяем цель, основной пользовательский сценарий и состав первого релиза без лишних функций.',
       format:
         'Поэтапно: структура и объём, затем рабочая реализация.',
-      color: 'from-blue-500/10 to-indigo-500/10',
+      color: 'from-slate-900/80 to-slate-900/40',
       detailsHref: '/razrabotka-sajta/',
       detailsLabel: 'Подробнее о разработке сайта',
     },
@@ -78,7 +78,7 @@ export const servicesSection = {
         'Определяем приоритетный участок и фиксируем конкретный объём ближайшей итерации.',
       format:
         'Итерационно: приоритет, объём, доработка, следующий шаг.',
-      color: 'from-amber-500/10 to-orange-500/10',
+      color: 'from-slate-900/80 to-slate-900/40',
       detailsHref: '/dorabotka-sajta/',
       detailsLabel: 'Подробнее о доработке сайтов',
     },
@@ -93,7 +93,7 @@ export const servicesSection = {
         'Провожу внешний аудит основных страниц, фиксирую проблемы, приоритеты и формирую понятный список исправлений.',
       format:
         'Отчёт для владельца и техническое ТЗ для разработчика: что исправить, почему это важно и в каком порядке.',
-      color: 'from-slate-500/10 to-slate-400/10',
+      color: 'from-slate-900/80 to-slate-900/40',
       detailsHref: '/audit-sajta/',
       detailsLabel: 'Подробнее об аудите сайта',
     },
@@ -108,7 +108,7 @@ export const servicesSection = {
         'Уточняем роли, ключевые действия и минимальный набор экранов для первого рабочего этапа.',
       format:
         'От сценариев и структуры к реализации интерфейса по этапам.',
-      color: 'from-violet-500/10 to-fuchsia-500/10',
+      color: 'from-slate-900/80 to-slate-900/40',
       detailsHref: '/razrabotka-veb-prilozhenij/',
       detailsLabel: 'Подробнее о веб-приложениях',
     },
@@ -123,7 +123,7 @@ export const servicesSection = {
         'Выбираем один самый болезненный сценарий и автоматизируем его первым этапом.',
       format:
         'Старт с одного сценария, затем масштабирование по необходимости.',
-      color: 'from-cyan-500/10 to-sky-500/10',
+      color: 'from-slate-900/80 to-slate-900/40',
     },
     {
       title: 'Личный VPN под ключ',
@@ -137,7 +137,7 @@ export const servicesSection = {
         'Подбираем VPS, настраиваем сервер, подключаем устройства и проверяем рабочий сценарий.',
       format:
         'Удалённо, с пошаговой настройкой и проверкой.',
-      color: 'from-green-500/10 to-lime-500/10',
+      color: 'from-slate-900/80 to-slate-900/40',
     },
   ] satisfies ServiceItem[],
   legalEngineering: {

@@ -7,7 +7,8 @@
     "dev": "vite",
     "generate:service-html": "node scripts/generate-service-html.mjs",
     "generate:article-html": "node scripts/generate-article-html.mjs",
-    "build": "npm run generate:service-html && npm run generate:article-html && vite build",
+    "generate:legal-html": "node scripts/generate-legal-html.mjs",
+    "build": "npm run generate:service-html && npm run generate:article-html && npm run generate:legal-html && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

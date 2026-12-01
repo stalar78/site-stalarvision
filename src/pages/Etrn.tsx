@@ -77,7 +77,7 @@ export default function Etrn() {
       <main>
         <section className="relative overflow-hidden pt-32 pb-18 sm:pt-36 sm:pb-24">
           <div className="absolute left-1/2 top-0 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-indigo-600/15 blur-[130px]" />
-          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-cyan-500/10 blur-[100px]" />
+          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-indigo-500/10 blur-[100px]" />
 
           <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8">
             <section aria-labelledby="etrn-title">
@@ -149,7 +149,7 @@ export default function Etrn() {
         <section id={etrnPage.change.id} className="bg-slate-950 py-16 sm:py-20">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="rounded-[2rem] border border-slate-800 bg-slate-900/45 p-6 sm:p-8 lg:p-10">
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-cyan-500/10 text-cyan-200">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-500/10 text-indigo-200">
                 <FileText size={24} />
               </div>
               <h2 className="text-3xl font-bold text-white sm:text-4xl">{etrnPage.change.title}</h2>
@@ -235,7 +235,7 @@ export default function Etrn() {
                 </li>
               ))}
             </ol>
-            <p className="mt-6 rounded-3xl border border-cyan-500/20 bg-cyan-500/10 p-5 text-sm leading-relaxed text-cyan-100/90 sm:text-base">
+            <p className="mt-6 rounded-3xl border border-indigo-500/20 bg-indigo-500/10 p-5 text-sm leading-relaxed text-indigo-100/90 sm:text-base">
               {etrnPage.architecture.callout}
             </p>
           </div>
@@ -266,10 +266,10 @@ export default function Etrn() {
         </section>
 
         <section id={etrnPage.demo.id} className="relative overflow-hidden bg-slate-950 py-16 sm:py-20">
-          <div className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
+          <div className="absolute right-[-10rem] top-16 h-96 w-96 rounded-full bg-indigo-500/10 blur-[120px]" />
           <div className="relative z-10 mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
             <div>
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-cyan-500/10 text-cyan-200">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-500/10 text-indigo-200">
                 <Workflow size={24} />
               </div>
               <h2 className="text-3xl font-bold text-white sm:text-4xl">{etrnPage.demo.title}</h2>
@@ -280,18 +280,18 @@ export default function Etrn() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={trackDemoCta}
-                className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl border border-cyan-300/30 bg-cyan-500/10 px-6 py-3.5 font-semibold text-cyan-100 transition-all duration-200 hover:-translate-y-0.5 hover:border-cyan-200/50 hover:bg-cyan-500/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70"
+                className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl border border-indigo-300/30 bg-indigo-500/10 px-6 py-3.5 font-semibold text-indigo-100 transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-200/50 hover:bg-indigo-500/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70"
               >
                 {etrnPage.demo.ctaLabel}
                 <ExternalLink size={18} />
               </a>
             </div>
             <div className="rounded-[2rem] border border-slate-800 bg-slate-900/45 p-5 sm:p-7">
-              <p className="mb-5 text-sm leading-relaxed text-cyan-100/85">{etrnPage.demo.callout}</p>
+              <p className="mb-5 text-sm leading-relaxed text-indigo-100/85">{etrnPage.demo.callout}</p>
               <div className="grid gap-3 sm:grid-cols-2">
                 {etrnPage.demo.features.map((feature) => (
                   <div key={feature} className="flex items-start gap-3 rounded-2xl border border-white/6 bg-slate-950/55 p-4 text-sm text-slate-300">
-                    <CheckCircle2 className="mt-0.5 shrink-0 text-cyan-300" size={16} />
+                    <CheckCircle2 className="mt-0.5 shrink-0 text-indigo-300" size={16} />
                     <span>{feature}</span>
                   </div>
                 ))}
@@ -391,7 +391,7 @@ export default function Etrn() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={trackDemoCta}
-                className="inline-flex items-center justify-center gap-2 rounded-2xl border border-cyan-300/30 bg-cyan-500/10 px-6 py-3.5 font-semibold text-cyan-100 transition-all duration-200 hover:-translate-y-0.5 hover:border-cyan-200/50 hover:bg-cyan-500/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl border border-indigo-300/30 bg-indigo-500/10 px-6 py-3.5 font-semibold text-indigo-100 transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-200/50 hover:bg-indigo-500/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70"
               >
                 Посмотреть ETRN Flow
                 <ExternalLink size={18} />

@@ -10,18 +10,8 @@ type Drop = {
 };
 
 const TOKENS = ['0', '1', '{}', '<>', '/', '#', '_', '+', '=', 'const', 'fn', 'api', 'dev'] as const;
-const COLORS = [
-  'rgba(129,140,248,0.46)',
-  'rgba(99,102,241,0.42)',
-  'rgba(56,189,248,0.38)',
-  'rgba(167,139,250,0.44)',
-] as const;
-const BRIGHT_COLORS = [
-  'rgba(129,140,248,0.62)',
-  'rgba(99,102,241,0.58)',
-  'rgba(56,189,248,0.56)',
-  'rgba(167,139,250,0.6)',
-] as const;
+const COLORS = ['rgba(129,140,248,0.28)', 'rgba(99,102,241,0.24)'] as const;
+const BRIGHT_COLORS = ['rgba(129,140,248,0.40)', 'rgba(99,102,241,0.34)'] as const;
 
 const pick = <T,>(items: readonly T[]) => items[Math.floor(Math.random() * items.length)];
 
@@ -176,7 +166,7 @@ export function DigitalRainBackground() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 z-[2] overflow-hidden opacity-65 [mask-image:linear-gradient(to_bottom,transparent,black_16%,black_84%,transparent)]"
+      className="pointer-events-none absolute inset-0 z-[2] overflow-hidden opacity-50 [mask-image:linear-gradient(to_bottom,transparent,black_16%,black_84%,transparent)]"
     >
       <canvas ref={canvasRef} className="h-full w-full" />
     </div>

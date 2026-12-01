@@ -36,7 +36,7 @@ export function SoftwareCases() {
     <section id="software-cases" className="relative bg-slate-950 py-20 sm:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-10 sm:mb-12">
-          <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-cyan-200">
+          <div className="inline-flex items-center gap-2 rounded-full border border-indigo-400/20 bg-indigo-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-indigo-200">
             <Monitor size={14} />
             {softwareCasesSection.eyebrow}
           </div>
@@ -66,7 +66,7 @@ export function SoftwareCases() {
                 className="h-full overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/45"
               >
                 {item.image && !failedImages[item.title] ? (
-                  <div className="relative aspect-[16/10] overflow-hidden border-b border-slate-800 bg-gradient-to-br from-slate-900 via-slate-950 to-cyan-950/40 sm:aspect-video">
+                  <div className="relative aspect-[16/10] overflow-hidden border-b border-slate-800 bg-gradient-to-br from-slate-900 via-slate-950 to-indigo-950/40 sm:aspect-video">
                     <img
                       src={item.image}
                       alt={`${item.title}: интерфейс проекта`}
@@ -82,9 +82,9 @@ export function SoftwareCases() {
                     />
                   </div>
                 ) : item.image ? (
-                  <div className="relative flex aspect-[16/10] items-center justify-center border-b border-slate-800 bg-gradient-to-br from-slate-900 via-slate-950 to-cyan-950/40 px-5 text-center sm:aspect-video">
+                  <div className="relative flex aspect-[16/10] items-center justify-center border-b border-slate-800 bg-gradient-to-br from-slate-900 via-slate-950 to-indigo-950/40 px-5 text-center sm:aspect-video">
                     <div className="rounded-2xl border border-white/10 bg-slate-950/60 px-4 py-3 backdrop-blur-sm">
-                      <ImageOff size={18} className="mx-auto mb-2 text-cyan-300/80" />
+                      <ImageOff size={18} className="mx-auto mb-2 text-indigo-300/80" />
                       <div className="text-[10px] font-bold uppercase tracking-[0.24em] text-slate-300">
                         Скриншот временно недоступен
                       </div>
@@ -94,7 +94,7 @@ export function SoftwareCases() {
 
                 <div className="p-5 sm:p-6">
                   <div className="mb-4 flex items-start justify-between gap-3">
-                    <div className="flex items-center gap-2 rounded-xl border border-cyan-400/25 bg-cyan-500/10 px-3 py-2 text-cyan-200">
+                    <div className="flex items-center gap-2 rounded-xl border border-indigo-400/25 bg-indigo-500/10 px-3 py-2 text-indigo-200">
                       <MainIcon size={16} />
                       <span className="text-[11px] font-bold uppercase tracking-[0.18em]">Software case</span>
                     </div>
@@ -174,7 +174,7 @@ export function SoftwareCases() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`Открыть демо ${item.title}`}
-                          className="inline-flex items-center gap-2 rounded-xl border border-cyan-300/40 bg-cyan-500/10 px-3.5 py-2 text-sm font-semibold text-cyan-100 transition-colors hover:border-cyan-200 hover:bg-cyan-500/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/60"
+                          className="inline-flex items-center gap-2 rounded-xl border border-indigo-300/40 bg-indigo-500/10 px-3.5 py-2 text-sm font-semibold text-indigo-100 transition-colors hover:border-indigo-200 hover:bg-indigo-500/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/60"
                         >
                           <ExternalLink size={16} />
                           Открыть демо
@@ -186,7 +186,7 @@ export function SoftwareCases() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`Открыть GitHub ${item.title}`}
-                          className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-950/60 px-3.5 py-2 text-sm font-semibold text-slate-200 transition-colors hover:border-cyan-300/50 hover:bg-cyan-500/10 hover:text-cyan-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/60"
+                          className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-950/60 px-3.5 py-2 text-sm font-semibold text-slate-200 transition-colors hover:border-indigo-300/50 hover:bg-indigo-500/10 hover:text-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/60"
                         >
                           <Github size={16} />
                           {item.repositoryUrl ? 'GitHub' : 'Открыть GitHub'}

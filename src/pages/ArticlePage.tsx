@@ -70,7 +70,7 @@ export function ArticlePage({ article, structuredData }: ArticlePageProps) {
         <article className="relative overflow-hidden">
           <header className="relative overflow-hidden pb-12 pt-32 sm:pb-16 sm:pt-36">
             <div aria-hidden="true" className="absolute left-1/2 top-0 h-[38rem] w-[38rem] -translate-x-1/2 rounded-full bg-indigo-600/13 blur-[130px]" />
-            <div aria-hidden="true" className="absolute right-[-10rem] top-36 h-80 w-80 rounded-full bg-cyan-500/10 blur-[100px]" />
+            <div aria-hidden="true" className="absolute right-[-10rem] top-36 h-80 w-80 rounded-full bg-indigo-500/10 blur-[100px]" />
 
             <div className="relative z-10 mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[minmax(0,0.55fr)_minmax(0,0.45fr)] lg:items-center lg:px-8">
               <div className="min-w-0">
@@ -82,7 +82,7 @@ export function ArticlePage({ article, structuredData }: ArticlePageProps) {
                     <ArrowRight size={16} className="rotate-180" />
                     Все материалы
                   </a>
-                  <div className="inline-flex w-full max-w-full items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-200 sm:w-auto sm:tracking-[0.22em]">
+                  <div className="inline-flex w-full max-w-full items-center gap-2 rounded-full border border-indigo-300/25 bg-indigo-300/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-indigo-200 sm:w-auto sm:tracking-[0.22em]">
                     <BookOpen size={14} className="shrink-0" />
                     <span className="min-w-0 break-words">{article.category}</span>
                   </div>
@@ -155,7 +155,7 @@ export function ArticlePage({ article, structuredData }: ArticlePageProps) {
                     </ul>
                   </nav>
 
-                  <div className="min-w-0 overflow-hidden rounded-[2.25rem] border border-white/10 bg-[radial-gradient(circle_at_18%_0%,rgba(34,211,238,0.08),transparent_34%),linear-gradient(180deg,rgba(15,23,42,0.82),rgba(2,6,23,0.92))] p-5 shadow-2xl shadow-slate-950/30 sm:p-8 lg:p-10">
+                  <div className="min-w-0 overflow-hidden rounded-[2.25rem] border border-white/10 bg-[radial-gradient(circle_at_18%_0%,rgba(99,102,241,0.052),transparent_34%),linear-gradient(180deg,rgba(15,23,42,0.82),rgba(2,6,23,0.92))] p-5 shadow-2xl shadow-slate-950/30 sm:p-8 lg:p-10">
                     <div className="mx-auto max-w-[46rem] space-y-16">
                       {article.lead?.length ? (
                         <div className="space-y-6 border-b border-slate-800 pb-12 text-lg leading-9 text-slate-200 sm:text-xl sm:leading-10">
@@ -184,7 +184,7 @@ export function ArticlePage({ article, structuredData }: ArticlePageProps) {
                                     <a
                                       key={`${section.id}-${paragraphIndex}-${segmentIndex}`}
                                       href={segment.href}
-                                      className="font-semibold text-cyan-200 underline decoration-cyan-300/35 underline-offset-4 transition-colors hover:text-cyan-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70"
+                                      className="font-semibold text-indigo-200 underline decoration-indigo-300/35 underline-offset-4 transition-colors hover:text-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70"
                                     >
                                       {content}
                                     </a>
@@ -198,7 +198,7 @@ export function ArticlePage({ article, structuredData }: ArticlePageProps) {
                               <ul className="space-y-3">
                                 {section.items.map((item) => (
                                   <li key={item} className="flex gap-3">
-                                    <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-300" />
+                                    <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-300" />
                                     <span>{item}</span>
                                   </li>
                                 ))}
@@ -212,11 +212,11 @@ export function ArticlePage({ article, structuredData }: ArticlePageProps) {
                                 key={`${section.id}-${callout.title}`}
                                 className={`mt-8 rounded-[1.75rem] border p-5 sm:p-6 ${
                                   callout.type === 'summary'
-                                    ? 'border-cyan-300/20 bg-cyan-300/8'
+                                    ? 'border-indigo-300/20 bg-indigo-300/8'
                                     : 'border-indigo-300/20 bg-indigo-500/8'
                                 }`}
                               >
-                                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-950/55 text-cyan-200">
+                                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-950/55 text-indigo-200">
                                   <Quote size={18} />
                                 </div>
                                 <h3 className="text-xl font-bold text-white">{callout.title}</h3>
@@ -288,7 +288,7 @@ export function ArticlePage({ article, structuredData }: ArticlePageProps) {
                       </ol>
                     </section>
 
-                    <section id="conclusion" className="mx-auto mt-16 max-w-[46rem] scroll-mt-28 rounded-[2rem] border border-cyan-300/20 bg-cyan-300/8 p-6 sm:p-8">
+                    <section id="conclusion" className="mx-auto mt-16 max-w-[46rem] scroll-mt-28 rounded-[2rem] border border-indigo-300/20 bg-indigo-300/8 p-6 sm:p-8">
                       <h2 className="text-3xl font-bold leading-tight text-white sm:text-4xl">
                         {article.conclusion.title}
                       </h2>

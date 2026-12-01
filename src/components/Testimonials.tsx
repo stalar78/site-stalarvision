@@ -49,11 +49,11 @@ export function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.08 + 0.12 }}
-              className={`overflow-hidden rounded-3xl border border-cyan-300/18 bg-[radial-gradient(circle_at_14%_0%,rgba(34,211,238,0.1),transparent_34%),linear-gradient(135deg,rgba(15,23,42,0.82),rgba(2,6,23,0.92))] p-5 sm:p-6 ${trustSection.clientRecommendations.length % 2 === 1 && index === 0 ? 'lg:col-span-2' : ''}`}
+              className={`overflow-hidden rounded-3xl border border-indigo-300/18 bg-[radial-gradient(circle_at_14%_0%,rgba(99,102,241,0.065),transparent_34%),linear-gradient(135deg,rgba(15,23,42,0.82),rgba(2,6,23,0.92))] p-5 sm:p-6 ${trustSection.clientRecommendations.length % 2 === 1 && index === 0 ? 'lg:col-span-2' : ''}`}
             >
               <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_7rem] lg:items-start">
                 <div>
-                  <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-cyan-200 sm:text-[11px]">
+                  <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-indigo-300/20 bg-indigo-300/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-200 sm:text-[11px]">
                     {recommendation.compactEyebrow}
                   </div>
                   <div className="flex items-start gap-4">
@@ -61,7 +61,7 @@ export function Testimonials() {
                       <Quote size={20} />
                     </div>
                     <div className="min-w-0">
-                      <div className="text-sm font-semibold text-cyan-100">{recommendation.company}</div>
+                      <div className="text-sm font-semibold text-indigo-100">{recommendation.company}</div>
                       <blockquote className="mt-3 text-base leading-relaxed text-slate-100 sm:text-lg">
                         {recommendation.quote}
                       </blockquote>
@@ -81,7 +81,7 @@ export function Testimonials() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={recommendation.openAriaLabel}
-                          className="inline-flex items-center justify-center rounded-2xl border border-slate-700 bg-slate-950/35 px-4 py-2.5 text-sm font-semibold text-slate-300 transition-colors hover:border-cyan-300/35 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70"
+                          className="inline-flex items-center justify-center rounded-2xl border border-slate-700 bg-slate-950/35 px-4 py-2.5 text-sm font-semibold text-slate-300 transition-colors hover:border-indigo-300/35 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70"
                         >
                           {recommendation.compactOpenLabel}
                         </a>
@@ -94,7 +94,7 @@ export function Testimonials() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={recommendation.openAriaLabel}
-                  className="hidden overflow-hidden rounded-2xl border border-white/10 bg-slate-950/45 p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70 lg:block"
+                  className="hidden overflow-hidden rounded-2xl border border-white/10 bg-slate-950/45 p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/70 lg:block"
                 >
                   <img
                     src={recommendation.image}

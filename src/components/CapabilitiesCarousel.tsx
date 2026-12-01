@@ -302,7 +302,7 @@ export function CapabilitiesCarousel() {
 
   return (
     <section id="capabilities" className="relative overflow-hidden bg-slate-950 py-20 sm:py-24">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(79,70,229,0.2),transparent_42%),radial-gradient(circle_at_bottom_right,rgba(34,211,238,0.14),transparent_38%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(79,70,229,0.2),transparent_42%),radial-gradient(circle_at_bottom_right,rgba(99,102,241,0.091),transparent_38%)]" />
       <div className="absolute left-1/2 top-0 h-72 w-[90vw] -translate-x-1/2 rounded-full bg-indigo-600/10 blur-3xl" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -486,7 +486,7 @@ export function CapabilitiesCarousel() {
                                 : 'border-white/6 bg-slate-950/20'
                         }`}
                       >
-                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.18),transparent_50%),radial-gradient(circle_at_bottom_right,rgba(34,211,238,0.12),transparent_42%)]" />
+                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.18),transparent_50%),radial-gradient(circle_at_bottom_right,rgba(99,102,241,0.078),transparent_42%)]" />
                         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/15 to-transparent" />
                         {isActive ? (
                           <div className="pointer-events-none absolute inset-x-8 bottom-5 h-14 rounded-full bg-indigo-500/20 blur-2xl" />

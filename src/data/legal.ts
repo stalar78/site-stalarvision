@@ -1,4 +1,5 @@
 import { profile } from '@/data/profile';
+import legalPageSeo from './legalPageSeo.json';
 
 type LegalSection = {
   id: string;
@@ -22,11 +23,7 @@ type LegalSectionLink = {
 export const CONSENT_PERSONAL_DATA_VERSION = '2026-08-23';
 
 export const privacyPage = {
-  seo: {
-    title: `Политика обработки персональных данных | ${profile.brand.fullName}`,
-    description:
-      `Базовая информация об обработке персональных данных, контактах и реквизитах ${profile.brand.fullName}.`,
-  },
+  seo: legalPageSeo.privacy,
   hero: {
     eyebrow: 'Документы сайта',
     title: 'Политика обработки персональных данных',
@@ -120,11 +117,7 @@ export const privacyPage = {
 
 export const consentPersonalDataPage = {
   version: CONSENT_PERSONAL_DATA_VERSION,
-  seo: {
-    title: `Согласие на обработку персональных данных | ${profile.brand.fullName}`,
-    description:
-      `Согласие на обработку персональных данных для ответа на обращение и предварительного обсуждения задачи на сайте ${profile.brand.fullName}.`,
-  },
+  seo: legalPageSeo.consentPersonalData,
   hero: {
     eyebrow: 'Документы сайта',
     title: 'Согласие на обработку персональных данных',
@@ -208,11 +201,7 @@ type TermsPageData = {
 };
 
 export const termsPage: TermsPageData = {
-  seo: {
-    title: `Условия использования | ${profile.brand.fullName}`,
-    description:
-      `Условия использования сайта ${profile.brand.fullName}: информационный характер материалов, обратная связь, заявки, персональные данные и контакты.`,
-  },
+  seo: legalPageSeo.terms,
   hero: {
     eyebrow: 'Документы сайта',
     title: 'Условия использования',

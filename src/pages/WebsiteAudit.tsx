@@ -52,7 +52,7 @@ export default function WebsiteAudit() {
       <main>
         <section className="relative overflow-hidden pt-32 pb-18 sm:pt-36 sm:pb-24">
           <div className="absolute left-1/2 top-0 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-indigo-600/15 blur-[130px]" />
-          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-cyan-500/10 blur-[100px]" />
+          <div className="absolute right-[-8rem] top-40 h-80 w-80 rounded-full bg-indigo-500/10 blur-[100px]" />
 
           <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8">
             <section aria-labelledby="website-audit-title">

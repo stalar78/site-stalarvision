@@ -7,10 +7,10 @@ type MetaConfig = {
   ogType?: string;
   ogLocale?: string;
   ogSiteName?: string;
-  ogUrl?: string;
+  ogUrl?: string | null;
   ogImage?: string;
   ogImageAlt?: string;
-  canonical?: string;
+  canonical?: string | null;
   twitterCard?: string;
   twitterTitle?: string;
   twitterDescription?: string;
@@ -107,7 +107,9 @@ export const applyDocumentMeta = ({
     });
   }
 
-  if (ogUrl) {
+  if (ogUrl === null) {
+    document.head.querySelector('meta[property="og:url"]')?.remove();
+  } else if (ogUrl) {
     upsertMeta('meta[property="og:url"]', {
       property: 'og:url',
       content: ogUrl,
@@ -128,7 +130,9 @@ export const applyDocumentMeta = ({
     });
   }
 
-  if (canonical) {
+  if (canonical === null) {
+    document.head.querySelector('link[rel="canonical"]')?.remove();
+  } else if (canonical) {
     upsertLink('link[rel="canonical"]', {
       rel: 'canonical',
       href: canonical,
