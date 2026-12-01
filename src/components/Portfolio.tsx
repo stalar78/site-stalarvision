@@ -65,7 +65,7 @@ export function Portfolio() {
             const isRealProject = project.status === 'real-project';
             const badgeLabel = isRealProject ? 'Реальный проект' : casesSection.representativeLabel;
             const badgeClassName = isRealProject
-              ? 'border-emerald-300/20 bg-emerald-500/12 text-emerald-100'
+              ? 'border-indigo-300/20 bg-indigo-500/12 text-indigo-100'
               : 'border-white/10 bg-slate-950/80 text-slate-200';
             const scenarioLabel = isRealProject ? 'Задача проекта' : 'Формат задачи';
             const neededLabel = isRealProject ? 'Что реализовано' : 'Что важно на старте';
@@ -93,7 +93,7 @@ export function Portfolio() {
               className="group flex self-start flex-col overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:-translate-y-0.5 hover:border-indigo-500/30"
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-slate-900 via-slate-950 to-indigo-950/40 sm:aspect-video">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(99,102,241,0.28),transparent_45%),radial-gradient(circle_at_bottom_right,rgba(168,85,247,0.18),transparent_42%)]" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(99,102,241,0.28),transparent_45%),radial-gradient(circle_at_bottom_right,rgba(99,102,241,0.117),transparent_42%)]" />
                 {project.image && !failedImages[project.title] ? (
                   <div className={isBrandMarkMedia ? 'absolute inset-0 flex items-center justify-center p-8 sm:p-10' : 'absolute inset-0'}>
                     <img
@@ -116,12 +116,12 @@ export function Portfolio() {
                   </div>
                 ) : project.cover ? (
                   <div className="absolute inset-0 flex items-center justify-center px-5 text-center">
-                    <div className="max-w-[18rem] rounded-3xl border border-emerald-300/15 bg-slate-950/65 px-5 py-5 shadow-2xl shadow-emerald-950/20 backdrop-blur-sm">
-                      <CoverIcon size={28} className="mx-auto mb-3 text-emerald-200" />
+                    <div className="max-w-[18rem] rounded-3xl border border-indigo-300/15 bg-slate-950/65 px-5 py-5 shadow-2xl shadow-indigo-950/20 backdrop-blur-sm">
+                      <CoverIcon size={28} className="mx-auto mb-3 text-indigo-200" />
                       <div className="text-2xl font-bold tracking-tight text-white">
                         {project.cover.title}
                       </div>
-                      <div className="mt-2 text-xs font-semibold uppercase tracking-[0.18em] text-emerald-100/80">
+                      <div className="mt-2 text-xs font-semibold uppercase tracking-[0.18em] text-indigo-100/80">
                         {project.cover.subtitle}
                       </div>
                     </div>
@@ -197,8 +197,8 @@ export function Portfolio() {
                 </div>
 
                 {perspective ? (
-                  <details className="group/perspective mb-6 rounded-2xl border border-emerald-400/20 bg-emerald-500/5 p-4">
-                    <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-[10px] font-bold uppercase tracking-[0.24em] text-emerald-200 marker:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300/60">
+                  <details className="group/perspective mb-6 rounded-2xl border border-indigo-400/20 bg-indigo-500/5 p-4">
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-[10px] font-bold uppercase tracking-[0.24em] text-indigo-200 marker:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/60">
                       <span>Перспектива развития</span>
                       <ChevronDown
                         size={16}
@@ -211,13 +211,13 @@ export function Portfolio() {
                       <div className="space-y-3">
                         {perspective.groups.map((group) => (
                           <div key={group.title} className="rounded-xl border border-slate-700/60 bg-slate-950/35 p-3">
-                            <div className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-emerald-100">
+                            <div className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-100">
                               {group.title}
                             </div>
                             <div className="space-y-1.5">
                               {group.items.map((item) => (
                                 <div key={item} className="flex items-start gap-2">
-                                  <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-emerald-300" />
+                                  <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-indigo-300" />
                                   <span>{item}</span>
                                 </div>
                               ))}
@@ -225,7 +225,7 @@ export function Portfolio() {
                           </div>
                         ))}
                       </div>
-                      <p className="border-t border-emerald-300/15 pt-3 text-xs leading-relaxed text-slate-400">
+                      <p className="border-t border-indigo-300/15 pt-3 text-xs leading-relaxed text-slate-400">
                         {perspective.disclaimer}
                       </p>
                     </div>
@@ -284,11 +284,11 @@ export function Portfolio() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.08 }}
-          className="mt-7 rounded-3xl border border-cyan-400/20 bg-gradient-to-br from-slate-900/80 via-slate-900/60 to-cyan-950/20 p-5 sm:mt-8 sm:p-6"
+          className="mt-7 rounded-3xl border border-indigo-400/20 bg-gradient-to-br from-slate-900/80 via-slate-900/60 to-indigo-950/20 p-5 sm:mt-8 sm:p-6"
         >
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div className="min-w-0">
-              <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-cyan-200">
+              <div className="inline-flex items-center gap-2 rounded-full border border-indigo-300/25 bg-indigo-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-indigo-200">
                 <LayoutTemplate size={14} />
                 {ownedProductSpotlight.eyebrow}
               </div>
@@ -303,7 +303,7 @@ export function Portfolio() {
               href={ownedProductSpotlight.link.href}
               {...externalLinkProps}
               aria-label={ownedProductSpotlight.link.label}
-              className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-cyan-300/30 bg-cyan-500/10 px-4 py-2.5 text-sm font-semibold text-cyan-100 transition-colors hover:border-cyan-200/50 hover:bg-cyan-500/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/60"
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-indigo-300/30 bg-indigo-500/10 px-4 py-2.5 text-sm font-semibold text-indigo-100 transition-colors hover:border-indigo-200/50 hover:bg-indigo-500/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/60"
             >
               {ownedProductSpotlight.link.label}
               <ExternalLink size={16} />
@@ -316,7 +316,7 @@ export function Portfolio() {
                 key={highlight}
                 className="rounded-xl border border-slate-700/70 bg-slate-950/50 px-3.5 py-2.5 text-sm text-slate-200"
               >
-                <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 align-middle" />
+                <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-indigo-300 align-middle" />
                 {highlight}
               </div>
             ))}

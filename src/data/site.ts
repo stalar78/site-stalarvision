@@ -251,42 +251,42 @@ export const processSection = {
       title: 'Обсуждение задачи',
       description:
         'Сначала разбираю задачу, ограничения проекта и то, какой результат действительно нужен на первом этапе.',
-      color: 'bg-blue-500/10 text-blue-500',
+      color: 'bg-indigo-500/10 text-indigo-300',
     },
     {
       icon: Search,
       title: 'Анализ и решение',
       description:
         'Провожу аудит текущей ситуации и предлагаю решение, которое подходит задаче, а не выглядит красиво только на бумаге.',
-      color: 'bg-indigo-500/10 text-indigo-500',
+      color: 'bg-indigo-500/10 text-indigo-300',
     },
     {
       icon: PenTool,
       title: 'Дизайн и прототип',
       description:
         'Собираю структуру и прототип там, где это помогает заранее согласовать логику интерфейса и не терять время в разработке.',
-      color: 'bg-purple-500/10 text-purple-500',
+      color: 'bg-indigo-500/10 text-indigo-300',
     },
     {
       icon: Code,
       title: 'Разработка',
       description:
         'Реализую рабочую часть проекта и держу в фокусе читаемую базу, которую можно поддерживать и развивать дальше.',
-      color: 'bg-pink-500/10 text-pink-500',
+      color: 'bg-indigo-500/10 text-indigo-300',
     },
     {
       icon: ShieldCheck,
       title: 'QA и Тестирование',
       description:
         'Проверяю ключевые сценарии, убираю очевидные ошибки и смотрю, чтобы проект вёл себя адекватно на разных устройствах.',
-      color: 'bg-emerald-500/10 text-emerald-500',
+      color: 'bg-indigo-500/10 text-indigo-300',
     },
     {
       icon: Rocket,
       title: 'Запуск и поддержка',
       description:
         'Помогаю с запуском, передачей проекта и следующими доработками, если мы заранее закладываем это в работу.',
-      color: 'bg-amber-500/10 text-amber-500',
+      color: 'bg-indigo-500/10 text-indigo-300',
     },
   ] satisfies ProcessStep[],
 };
