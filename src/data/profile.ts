@@ -1,3 +1,5 @@
+import legalPageSeo from './legalPageSeo.json';
+
 const productionSiteUrl = 'https://stalarvision.ru';
 const defaultOgImagePath = '/brand/share-preview.png';
 
@@ -11,12 +13,13 @@ export const profile = {
   seo: {
     siteUrl: productionSiteUrl,
     defaultPath: '/',
-    privacyPath: '/privacy',
-    termsPath: '/terms',
+    privacyPath: legalPageSeo.privacy.path,
+    termsPath: legalPageSeo.terms.path,
+    consentPersonalDataPath: legalPageSeo.consentPersonalData.path,
     htmlLang: 'ru',
-    title: 'Stalar Vision | Независимый разработчик для бизнеса',
+    title: 'Разработка сайтов и веб-приложений для бизнеса | Stalar Vision',
     description:
-      'Stalar Vision — независимый разработчик: запуск сайтов и веб-приложений, доработка существующих проектов, технический разбор и аудит работающего сайта.',
+      'Разрабатываю и дорабатываю сайты и веб-приложения для бизнеса. Технический аудит, автоматизация и Legal Engineering. Работаю напрямую.',
     ogType: 'website',
     ogLocale: 'ru_RU',
     ogImageUrl: `${productionSiteUrl}${defaultOgImagePath}`,

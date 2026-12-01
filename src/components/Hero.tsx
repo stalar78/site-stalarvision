@@ -316,10 +316,10 @@ export function Hero() {
               </div>
 
               <h1 className="mb-5 text-pretty text-4xl font-bold tracking-[-0.05em] leading-[0.99] text-slate-50 sm:mb-6 sm:text-[2.8rem] md:text-[3rem] md:leading-[1.01] lg:text-[3.05rem] xl:text-[3.35rem]">
-                <span className="block text-slate-50">{heroSection.title.lead}</span>
+                <span className="block text-slate-50">{heroSection.title.lead}</span>{' '}
                 <span className="mt-1 block bg-gradient-to-r from-indigo-400 via-violet-400 to-fuchsia-400 bg-clip-text text-transparent">
                   {heroSection.title.accent}
-                </span>
+                </span>{' '}
                 {heroSection.title.tail ? <span className="mt-1 block text-slate-100">{heroSection.title.tail}</span> : null}
               </h1>
 

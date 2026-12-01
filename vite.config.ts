@@ -52,6 +52,10 @@ export default defineConfig(({ mode }) => {
       rollupOptions: {
         input: {
           main: path.resolve(__dirname, 'index.html'),
+          privacy: path.resolve(__dirname, 'privacy/index.html'),
+          terms: path.resolve(__dirname, 'terms/index.html'),
+          consentPersonalData: path.resolve(__dirname, 'consent-personal-data/index.html'),
+          notFound: path.resolve(__dirname, '404.html'),
           cakeAndShapeCase: path.resolve(__dirname, 'cases/cake-and-shape/index.html'),
           eisProcurementAnalyzerCase: path.resolve(__dirname, 'cases/eis-procurement-analyzer/index.html'),
           websiteImprovement: path.resolve(__dirname, 'dorabotka-sajta/index.html'),

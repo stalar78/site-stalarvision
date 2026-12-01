@@ -198,7 +198,7 @@ export const contactSection = {
     consentLabel:
       'Я даю согласие на обработку персональных данных для ответа на обращение и предварительного обсуждения задачи.',
     consentLinkLabel: 'Согласие на обработку персональных данных',
-    consentHref: '/consent-personal-data/',
+    consentHref: profile.seo.consentPersonalDataPath,
     privacyLinkLabel: 'Политика обработки персональных данных',
     privacyHref: profile.seo.privacyPath,
     submitLabel: 'Отправить обращение',

@@ -1,0 +1,23 @@
+{
+  "privacy": {
+    "path": "/privacy",
+    "title": "Политика обработки персональных данных | Stalar Vision",
+    "description": "Базовая информация об обработке персональных данных, контактах и реквизитах Stalar Vision."
+  },
+  "terms": {
+    "path": "/terms",
+    "title": "Условия использования | Stalar Vision",
+    "description": "Условия использования сайта Stalar Vision: информационный характер материалов, обратная связь, заявки, персональные данные и контакты."
+  },
+  "consentPersonalData": {
+    "path": "/consent-personal-data",
+    "title": "Согласие на обработку персональных данных | Stalar Vision",
+    "description": "Согласие на обработку персональных данных для ответа на обращение и предварительного обсуждения задачи на сайте Stalar Vision."
+  },
+  "notFound": {
+    "title": "Страница не найдена | Stalar Vision",
+    "description": "Запрошенная страница не найдена. Вернитесь на главную Stalar Vision или используйте основные разделы сайта.",
+    "ogDescription": "Запрошенная страница не найдена. Вернитесь на главную Stalar Vision.",
+    "robots": "noindex,nofollow"
+  }
+}
