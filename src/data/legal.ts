@@ -193,7 +193,21 @@ export const consentPersonalDataPage = {
     'Согласие предоставляется непосредственно перед отправкой обращения через форму сайта.',
 };
 
-export const termsPage = {
+type TermsPageData = {
+  seo: {
+    title: string;
+    description: string;
+  };
+  hero: {
+    eyebrow: string;
+    title: string;
+    description: string;
+  };
+  sections: LegalSection[];
+  note: string;
+};
+
+export const termsPage: TermsPageData = {
   seo: {
     title: `Условия использования | ${profile.brand.fullName}`,
     description:

@@ -1,4 +1,36 @@
-export const softwareCasesSection = {
+type SoftwareCaseItem = {
+  icon: string;
+  title: string;
+  shortDescription: string;
+  problem: string;
+  features: string[];
+  tags: string[];
+  status: string;
+  focus: string;
+  limitations?: string;
+  image?: string;
+  demoUrl?: string;
+  repositoryUrl?: string;
+  github?: string;
+};
+
+type SoftwareCasesSection = {
+  eyebrow: string;
+  title: {
+    lead: string;
+    accent: string;
+  };
+  description: string;
+  note: string;
+  cta: {
+    note: string;
+    label: string;
+    href: string;
+  };
+  items: SoftwareCaseItem[];
+};
+
+export const softwareCasesSection: SoftwareCasesSection = {
   eyebrow: 'Рабочие программные решения',
   title: {
     lead: 'Прикладное ПО',
